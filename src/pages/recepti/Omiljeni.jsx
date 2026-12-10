@@ -58,6 +58,7 @@ export default function Omiljeni() {
                             >
                                 <td className="lead">
                                     <Link to={`/recepti/${recept.id}/detalji`}
+                                    className="recept-naziv"
                                         style={{
                                             color: '#35483b',
                                             fontWeight: 'bold',

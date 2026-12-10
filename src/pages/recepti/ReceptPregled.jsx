@@ -196,6 +196,7 @@ export default function ReceptPregled() {
                                 >
                                     <td className="lead">
                                         <Link to={`/recepti/${recept.id}/detalji`}
+                                            className="recept-naziv"
                                             style={{
                                                 color: '#35483b',
                                                 fontWeight: 'bold',
@@ -278,6 +279,7 @@ export default function ReceptPregled() {
                         <Card.Body>
                             <Card.Title className="d-flex align-items-center gap-2">
                                 <Link to={`/recepti/${recept.id}/detalji`}
+                                    className="recept-naziv"
                                     style={{
                                         color: '#35483b',
                                         textDecoration: 'none',

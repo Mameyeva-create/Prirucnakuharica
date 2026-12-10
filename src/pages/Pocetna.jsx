@@ -128,6 +128,7 @@ export default function Pocetna() {
                   <Form.Control size='sm' type='text' placeholder='jaja, brašno, mlijeko'
                     value={namirnice} onChange={(e) =>
                       setNamirnice(e.target.value)}
+                      className="pocetna-input"
                   />
                   <Button
                     type='submit' className='pocetna-gumb w-100'>

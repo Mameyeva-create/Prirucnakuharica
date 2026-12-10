@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react';
 import KategorijaService from '../services/kategorije/KategorijaService';
 import { useAuth } from '../context/AuthContext';
 import { GrServer } from 'react-icons/gr';
-
+import ThemeSwitcher from './ThemeSwitcher';
 
 
 export default function Izbornik() {
@@ -66,6 +66,9 @@ export default function Izbornik() {
                     />
                     {IME_APLIKACIJE}
                 </Navbar.Brand>
+                <div className="d-flex align-items-center me-2">
+                    <ThemeSwitcher />
+                </div>
                 <Navbar.Toggle aria-controls="basic-navbar-nav" />
 
                 {/* Справа: все пункты меню */}

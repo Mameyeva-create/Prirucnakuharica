@@ -312,7 +312,24 @@ footer hr {
     min-height: 30px;
     border-color: #d7d9d2;
 }
+/* ===== Тёмная тема ===== */
+/* Поле ввода */
+[data-bs-theme="dark"] .pocetna-input {
+    background-color: #35483b !important;
+    border-color: #35483b !important;
+    color: #ffffff !important;
+}
 
+[data-bs-theme="dark"] .pocetna-input::placeholder {
+    color: #c8e6c9 !important;
+    opacity: 1;
+}
+
+[data-bs-theme="dark"] .pocetna-input:focus {
+    background-color: #0d542b!important;
+    border-color: #81c784 !important;
+    box-shadow: 0 0 0 0.2rem rgba(46, 125, 50, 0.25);
+}
 .pocetna-gumb {
     min-height: 30px;
     padding-top: 4px;
@@ -346,6 +363,14 @@ footer hr {
     color: #25342d;
     margin-top: 2px;
     line-height: 1.1;
+}
+[data-bs-theme="dark"] .recept-naziv {
+  color: #35483b !important;
+  text-shadow: 
+    -1px -1px 0 #d0fae5,
+     1px -1px 0 #d0fae5,
+    -1px  1px 0 #d0fae5,
+     1px  1px 0 #d0fae5;
 }
 
 /* =========================
