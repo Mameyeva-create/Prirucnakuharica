@@ -105,6 +105,7 @@ export default function Omiljeni() {
                         <Card.Body>
                             <Card.Title>
                                 <Link to={`/recepti/${recept.id}/detalji`}
+                                 className="recept-naziv"
                                     onClick={(e) => e.stopPropagation()}
                                     style={{
                                         color: '#35483b',
